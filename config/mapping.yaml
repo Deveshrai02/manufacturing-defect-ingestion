@@ -1,0 +1,35 @@
+columns:
+  defect_id: int
+  product_id: int
+  defect_type: string
+  defect_location: string
+  repair_cost: float
+  severity: string
+  inspection_method: string
+  defect_date: date
+
+
+validations:
+  defect_type:
+    allowed_values:
+      - Functional
+      - Cosmetic
+      - Structural
+
+  defect_location:
+    allowed_values:
+      - Component
+      - Internal
+      - Surface
+
+  severity:
+    allowed_values:
+      - Minor
+      - Moderate
+      - Critical
+
+  inspection_method:
+    allowed_values:
+      - Visual inspection
+      - Automated Testing
+      - Manual Testing

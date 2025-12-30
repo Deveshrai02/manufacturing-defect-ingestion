@@ -1,0 +1,28 @@
+[
+  {
+    "row": {
+      "defect_id": 1001,
+      "product_id": 55,
+      "defect_type": "Functional",
+      "defect_date": "2024-02-27T00:00:00",
+      "defect_location": "Upper Surface",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 2.28
+    },
+    "reason": "defect_location has invalid value: Upper Surface"
+  },
+  {
+    "row": {
+      "defect_id": 1002,
+      "product_id": 72,
+      "defect_type": "Structural",
+      "defect_date": "NaT",
+      "defect_location": "Lower Surface",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 123.45
+    },
+    "reason": "NaTType does not support strftime"
+  }
+]

@@ -1,6 +1,1527 @@
 [
   {
     "row": {
+      "defect_id": 26,
+      "product_id": 39,
+      "defect_type": "Structural",
+      "defect_date": "2024-06-15T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 975.44
+    },
+    "reason": "repair_cost is above maximum: 975.44"
+  },
+  {
+    "row": {
+      "defect_id": 33,
+      "product_id": 14,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-05-15T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 953.54
+    },
+    "reason": "repair_cost is above maximum: 953.54"
+  },
+  {
+    "row": {
+      "defect_id": 35,
+      "product_id": 48,
+      "defect_type": "Functional",
+      "defect_date": "2024-04-04T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 955.91
+    },
+    "reason": "repair_cost is above maximum: 955.91"
+  },
+  {
+    "row": {
+      "defect_id": 56,
+      "product_id": 73,
+      "defect_type": "Structural",
+      "defect_date": "2024-01-19T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 957.6
+    },
+    "reason": "repair_cost is above maximum: 957.6"
+  },
+  {
+    "row": {
+      "defect_id": 78,
+      "product_id": 28,
+      "defect_type": "Functional",
+      "defect_date": "2024-06-20T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 975.87
+    },
+    "reason": "repair_cost is above maximum: 975.87"
+  },
+  {
+    "row": {
+      "defect_id": 79,
+      "product_id": 69,
+      "defect_type": "Structural",
+      "defect_date": "2024-03-23T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 967.14
+    },
+    "reason": "repair_cost is above maximum: 967.14"
+  },
+  {
+    "row": {
+      "defect_id": 80,
+      "product_id": 75,
+      "defect_type": "Structural",
+      "defect_date": "2024-01-11T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 992.69
+    },
+    "reason": "repair_cost is above maximum: 992.69"
+  },
+  {
+    "row": {
+      "defect_id": 89,
+      "product_id": 6,
+      "defect_type": "Functional",
+      "defect_date": "2024-05-01T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Moderate",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 920.26
+    },
+    "reason": "repair_cost is above maximum: 920.26"
+  },
+  {
+    "row": {
+      "defect_id": 102,
+      "product_id": 79,
+      "defect_type": "Structural",
+      "defect_date": "2024-06-25T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 973.66
+    },
+    "reason": "repair_cost is above maximum: 973.66"
+  },
+  {
+    "row": {
+      "defect_id": 105,
+      "product_id": 49,
+      "defect_type": "Structural",
+      "defect_date": "2024-04-30T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 922.07
+    },
+    "reason": "repair_cost is above maximum: 922.07"
+  },
+  {
+    "row": {
+      "defect_id": 109,
+      "product_id": 1,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-02-22T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 978.5
+    },
+    "reason": "repair_cost is above maximum: 978.5"
+  },
+  {
+    "row": {
+      "defect_id": 113,
+      "product_id": 67,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-04-08T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 998.27
+    },
+    "reason": "repair_cost is above maximum: 998.27"
+  },
+  {
+    "row": {
+      "defect_id": 140,
+      "product_id": 68,
+      "defect_type": "Functional",
+      "defect_date": "2024-04-04T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 955.54
+    },
+    "reason": "repair_cost is above maximum: 955.54"
+  },
+  {
+    "row": {
+      "defect_id": 143,
+      "product_id": 100,
+      "defect_type": "Functional",
+      "defect_date": "2024-05-27T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 916.79
+    },
+    "reason": "repair_cost is above maximum: 916.79"
+  },
+  {
+    "row": {
+      "defect_id": 147,
+      "product_id": 45,
+      "defect_type": "Structural",
+      "defect_date": "2024-04-05T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 926.31
+    },
+    "reason": "repair_cost is above maximum: 926.31"
+  },
+  {
+    "row": {
+      "defect_id": 155,
+      "product_id": 10,
+      "defect_type": "Structural",
+      "defect_date": "2024-01-24T00:00:00",
+      "defect_location": "Component",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 935.64
+    },
+    "reason": "repair_cost is above maximum: 935.64"
+  },
+  {
+    "row": {
+      "defect_id": 164,
+      "product_id": 6,
+      "defect_type": "Structural",
+      "defect_date": "2024-04-20T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 986.51
+    },
+    "reason": "repair_cost is above maximum: 986.51"
+  },
+  {
+    "row": {
+      "defect_id": 167,
+      "product_id": 99,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-01-27T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 950.97
+    },
+    "reason": "repair_cost is above maximum: 950.97"
+  },
+  {
+    "row": {
+      "defect_id": 170,
+      "product_id": 4,
+      "defect_type": "Functional",
+      "defect_date": "2024-05-16T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 942.03
+    },
+    "reason": "repair_cost is above maximum: 942.03"
+  },
+  {
+    "row": {
+      "defect_id": 173,
+      "product_id": 74,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-03-29T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 932.23
+    },
+    "reason": "repair_cost is above maximum: 932.23"
+  },
+  {
+    "row": {
+      "defect_id": 175,
+      "product_id": 6,
+      "defect_type": "Structural",
+      "defect_date": "2024-02-19T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 999.64
+    },
+    "reason": "repair_cost is above maximum: 999.64"
+  },
+  {
+    "row": {
+      "defect_id": 176,
+      "product_id": 13,
+      "defect_type": "Structural",
+      "defect_date": "2024-03-09T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 952.49
+    },
+    "reason": "repair_cost is above maximum: 952.49"
+  },
+  {
+    "row": {
+      "defect_id": 183,
+      "product_id": 8,
+      "defect_type": "Structural",
+      "defect_date": "2024-02-02T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 970.31
+    },
+    "reason": "repair_cost is above maximum: 970.31"
+  },
+  {
+    "row": {
+      "defect_id": 195,
+      "product_id": 17,
+      "defect_type": "Structural",
+      "defect_date": "2024-02-18T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 924.13
+    },
+    "reason": "repair_cost is above maximum: 924.13"
+  },
+  {
+    "row": {
+      "defect_id": 208,
+      "product_id": 22,
+      "defect_type": "Functional",
+      "defect_date": "2024-01-31T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 929.05
+    },
+    "reason": "repair_cost is above maximum: 929.05"
+  },
+  {
+    "row": {
+      "defect_id": 213,
+      "product_id": 75,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-01-30T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 917.3
+    },
+    "reason": "repair_cost is above maximum: 917.3"
+  },
+  {
+    "row": {
+      "defect_id": 223,
+      "product_id": 87,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-01-26T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 974.99
+    },
+    "reason": "repair_cost is above maximum: 974.99"
+  },
+  {
+    "row": {
+      "defect_id": 224,
+      "product_id": 51,
+      "defect_type": "Functional",
+      "defect_date": "2024-04-24T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 989.81
+    },
+    "reason": "repair_cost is above maximum: 989.81"
+  },
+  {
+    "row": {
+      "defect_id": 251,
+      "product_id": 33,
+      "defect_type": "Structural",
+      "defect_date": "2024-01-29T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 978.58
+    },
+    "reason": "repair_cost is above maximum: 978.58"
+  },
+  {
+    "row": {
+      "defect_id": 259,
+      "product_id": 74,
+      "defect_type": "Functional",
+      "defect_date": "2024-03-20T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 900.61
+    },
+    "reason": "repair_cost is above maximum: 900.61"
+  },
+  {
+    "row": {
+      "defect_id": 262,
+      "product_id": 77,
+      "defect_type": "Functional",
+      "defect_date": "2024-02-25T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 906.96
+    },
+    "reason": "repair_cost is above maximum: 906.96"
+  },
+  {
+    "row": {
+      "defect_id": 269,
+      "product_id": 99,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-03-09T00:00:00",
+      "defect_location": "Component",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 940.48
+    },
+    "reason": "repair_cost is above maximum: 940.48"
+  },
+  {
+    "row": {
+      "defect_id": 289,
+      "product_id": 61,
+      "defect_type": "Structural",
+      "defect_date": "2024-02-07T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 925.03
+    },
+    "reason": "repair_cost is above maximum: 925.03"
+  },
+  {
+    "row": {
+      "defect_id": 308,
+      "product_id": 47,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-01-08T00:00:00",
+      "defect_location": "Component",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 949.72
+    },
+    "reason": "repair_cost is above maximum: 949.72"
+  },
+  {
+    "row": {
+      "defect_id": 331,
+      "product_id": 74,
+      "defect_type": "Functional",
+      "defect_date": "2024-03-01T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 970.98
+    },
+    "reason": "repair_cost is above maximum: 970.98"
+  },
+  {
+    "row": {
+      "defect_id": 337,
+      "product_id": 68,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-05-24T00:00:00",
+      "defect_location": "Component",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 952.79
+    },
+    "reason": "repair_cost is above maximum: 952.79"
+  },
+  {
+    "row": {
+      "defect_id": 338,
+      "product_id": 31,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-01-03T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 959.59
+    },
+    "reason": "repair_cost is above maximum: 959.59"
+  },
+  {
+    "row": {
+      "defect_id": 358,
+      "product_id": 71,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-05-17T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Critical",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 999.25
+    },
+    "reason": "repair_cost is above maximum: 999.25"
+  },
+  {
+    "row": {
+      "defect_id": 372,
+      "product_id": 76,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-05-14T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 996.49
+    },
+    "reason": "repair_cost is above maximum: 996.49"
+  },
+  {
+    "row": {
+      "defect_id": 375,
+      "product_id": 48,
+      "defect_type": "Functional",
+      "defect_date": "2024-05-10T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 963.03
+    },
+    "reason": "repair_cost is above maximum: 963.03"
+  },
+  {
+    "row": {
+      "defect_id": 389,
+      "product_id": 49,
+      "defect_type": "Structural",
+      "defect_date": "2024-04-16T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 918.87
+    },
+    "reason": "repair_cost is above maximum: 918.87"
+  },
+  {
+    "row": {
+      "defect_id": 404,
+      "product_id": 47,
+      "defect_type": "Structural",
+      "defect_date": "2024-05-01T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 945.16
+    },
+    "reason": "repair_cost is above maximum: 945.16"
+  },
+  {
+    "row": {
+      "defect_id": 411,
+      "product_id": 86,
+      "defect_type": "Functional",
+      "defect_date": "2024-02-28T00:00:00",
+      "defect_location": "Component",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 957.36
+    },
+    "reason": "repair_cost is above maximum: 957.36"
+  },
+  {
+    "row": {
+      "defect_id": 417,
+      "product_id": 37,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-04-16T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 987.71
+    },
+    "reason": "repair_cost is above maximum: 987.71"
+  },
+  {
+    "row": {
+      "defect_id": 442,
+      "product_id": 92,
+      "defect_type": "Structural",
+      "defect_date": "2024-02-06T00:00:00",
+      "defect_location": "Component",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 914.32
+    },
+    "reason": "repair_cost is above maximum: 914.32"
+  },
+  {
+    "row": {
+      "defect_id": 448,
+      "product_id": 69,
+      "defect_type": "Functional",
+      "defect_date": "2024-05-10T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 908.59
+    },
+    "reason": "repair_cost is above maximum: 908.59"
+  },
+  {
+    "row": {
+      "defect_id": 452,
+      "product_id": 6,
+      "defect_type": "Structural",
+      "defect_date": "2024-03-04T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 903.36
+    },
+    "reason": "repair_cost is above maximum: 903.36"
+  },
+  {
+    "row": {
+      "defect_id": 462,
+      "product_id": 56,
+      "defect_type": "Structural",
+      "defect_date": "2024-02-18T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 918.39
+    },
+    "reason": "repair_cost is above maximum: 918.39"
+  },
+  {
+    "row": {
+      "defect_id": 472,
+      "product_id": 43,
+      "defect_type": "Functional",
+      "defect_date": "2024-03-24T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 907.98
+    },
+    "reason": "repair_cost is above maximum: 907.98"
+  },
+  {
+    "row": {
+      "defect_id": 483,
+      "product_id": 10,
+      "defect_type": "Structural",
+      "defect_date": "2024-02-17T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 933.3
+    },
+    "reason": "repair_cost is above maximum: 933.3"
+  },
+  {
+    "row": {
+      "defect_id": 497,
+      "product_id": 49,
+      "defect_type": "Functional",
+      "defect_date": "2024-03-28T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 975.5
+    },
+    "reason": "repair_cost is above maximum: 975.5"
+  },
+  {
+    "row": {
+      "defect_id": 501,
+      "product_id": 46,
+      "defect_type": "Structural",
+      "defect_date": "2024-01-13T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 922.52
+    },
+    "reason": "repair_cost is above maximum: 922.52"
+  },
+  {
+    "row": {
+      "defect_id": 504,
+      "product_id": 74,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-05-26T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 943.79
+    },
+    "reason": "repair_cost is above maximum: 943.79"
+  },
+  {
+    "row": {
+      "defect_id": 517,
+      "product_id": 88,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-06-12T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 942.94
+    },
+    "reason": "repair_cost is above maximum: 942.94"
+  },
+  {
+    "row": {
+      "defect_id": 521,
+      "product_id": 86,
+      "defect_type": "Structural",
+      "defect_date": "2024-01-07T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Critical",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 975.1
+    },
+    "reason": "repair_cost is above maximum: 975.1"
+  },
+  {
+    "row": {
+      "defect_id": 523,
+      "product_id": 6,
+      "defect_type": "Functional",
+      "defect_date": "2024-01-08T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 924.05
+    },
+    "reason": "repair_cost is above maximum: 924.05"
+  },
+  {
+    "row": {
+      "defect_id": 528,
+      "product_id": 8,
+      "defect_type": "Functional",
+      "defect_date": "2024-06-10T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 997.03
+    },
+    "reason": "repair_cost is above maximum: 997.03"
+  },
+  {
+    "row": {
+      "defect_id": 540,
+      "product_id": 20,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-02-14T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 908.53
+    },
+    "reason": "repair_cost is above maximum: 908.53"
+  },
+  {
+    "row": {
+      "defect_id": 542,
+      "product_id": 49,
+      "defect_type": "Functional",
+      "defect_date": "2024-06-25T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 960.15
+    },
+    "reason": "repair_cost is above maximum: 960.15"
+  },
+  {
+    "row": {
+      "defect_id": 554,
+      "product_id": 30,
+      "defect_type": "Functional",
+      "defect_date": "2024-01-28T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 900.37
+    },
+    "reason": "repair_cost is above maximum: 900.37"
+  },
+  {
+    "row": {
+      "defect_id": 557,
+      "product_id": 97,
+      "defect_type": "Functional",
+      "defect_date": "2024-03-03T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 945.18
+    },
+    "reason": "repair_cost is above maximum: 945.18"
+  },
+  {
+    "row": {
+      "defect_id": 561,
+      "product_id": 45,
+      "defect_type": "Functional",
+      "defect_date": "2024-03-27T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 930.11
+    },
+    "reason": "repair_cost is above maximum: 930.11"
+  },
+  {
+    "row": {
+      "defect_id": 565,
+      "product_id": 58,
+      "defect_type": "Structural",
+      "defect_date": "2024-01-15T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 946.8
+    },
+    "reason": "repair_cost is above maximum: 946.8"
+  },
+  {
+    "row": {
+      "defect_id": 569,
+      "product_id": 97,
+      "defect_type": "Functional",
+      "defect_date": "2024-05-14T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 904.32
+    },
+    "reason": "repair_cost is above maximum: 904.32"
+  },
+  {
+    "row": {
+      "defect_id": 570,
+      "product_id": 12,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-03-22T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 944.63
+    },
+    "reason": "repair_cost is above maximum: 944.63"
+  },
+  {
+    "row": {
+      "defect_id": 572,
+      "product_id": 73,
+      "defect_type": "Structural",
+      "defect_date": "2024-02-17T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 976.75
+    },
+    "reason": "repair_cost is above maximum: 976.75"
+  },
+  {
+    "row": {
+      "defect_id": 601,
+      "product_id": 46,
+      "defect_type": "Structural",
+      "defect_date": "2024-04-24T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 927.75
+    },
+    "reason": "repair_cost is above maximum: 927.75"
+  },
+  {
+    "row": {
+      "defect_id": 603,
+      "product_id": 45,
+      "defect_type": "Structural",
+      "defect_date": "2024-03-21T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 919.65
+    },
+    "reason": "repair_cost is above maximum: 919.65"
+  },
+  {
+    "row": {
+      "defect_id": 638,
+      "product_id": 89,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-04-07T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 967.29
+    },
+    "reason": "repair_cost is above maximum: 967.29"
+  },
+  {
+    "row": {
+      "defect_id": 641,
+      "product_id": 7,
+      "defect_type": "Functional",
+      "defect_date": "2024-01-30T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 959.61
+    },
+    "reason": "repair_cost is above maximum: 959.61"
+  },
+  {
+    "row": {
+      "defect_id": 662,
+      "product_id": 35,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-06-17T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 917.26
+    },
+    "reason": "repair_cost is above maximum: 917.26"
+  },
+  {
+    "row": {
+      "defect_id": 672,
+      "product_id": 16,
+      "defect_type": "Functional",
+      "defect_date": "2024-05-19T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 916.45
+    },
+    "reason": "repair_cost is above maximum: 916.45"
+  },
+  {
+    "row": {
+      "defect_id": 699,
+      "product_id": 1,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-04-04T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 940.9
+    },
+    "reason": "repair_cost is above maximum: 940.9"
+  },
+  {
+    "row": {
+      "defect_id": 706,
+      "product_id": 37,
+      "defect_type": "Functional",
+      "defect_date": "2024-05-24T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 969.4
+    },
+    "reason": "repair_cost is above maximum: 969.4"
+  },
+  {
+    "row": {
+      "defect_id": 714,
+      "product_id": 66,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-06-04T00:00:00",
+      "defect_location": "Component",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 932.34
+    },
+    "reason": "repair_cost is above maximum: 932.34"
+  },
+  {
+    "row": {
+      "defect_id": 718,
+      "product_id": 33,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-03-11T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 967.35
+    },
+    "reason": "repair_cost is above maximum: 967.35"
+  },
+  {
+    "row": {
+      "defect_id": 719,
+      "product_id": 18,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-04-04T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 909.42
+    },
+    "reason": "repair_cost is above maximum: 909.42"
+  },
+  {
+    "row": {
+      "defect_id": 727,
+      "product_id": 92,
+      "defect_type": "Functional",
+      "defect_date": "2024-01-12T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 988.41
+    },
+    "reason": "repair_cost is above maximum: 988.41"
+  },
+  {
+    "row": {
+      "defect_id": 734,
+      "product_id": 85,
+      "defect_type": "Functional",
+      "defect_date": "2024-02-16T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 995.47
+    },
+    "reason": "repair_cost is above maximum: 995.47"
+  },
+  {
+    "row": {
+      "defect_id": 743,
+      "product_id": 27,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-01-24T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 921.78
+    },
+    "reason": "repair_cost is above maximum: 921.78"
+  },
+  {
+    "row": {
+      "defect_id": 748,
+      "product_id": 41,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-02-14T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 990.02
+    },
+    "reason": "repair_cost is above maximum: 990.02"
+  },
+  {
+    "row": {
+      "defect_id": 760,
+      "product_id": 31,
+      "defect_type": "Structural",
+      "defect_date": "2024-06-22T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 950.2
+    },
+    "reason": "repair_cost is above maximum: 950.2"
+  },
+  {
+    "row": {
+      "defect_id": 762,
+      "product_id": 27,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-02-15T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 917.24
+    },
+    "reason": "repair_cost is above maximum: 917.24"
+  },
+  {
+    "row": {
+      "defect_id": 774,
+      "product_id": 35,
+      "defect_type": "Structural",
+      "defect_date": "2024-03-17T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 957.27
+    },
+    "reason": "repair_cost is above maximum: 957.27"
+  },
+  {
+    "row": {
+      "defect_id": 780,
+      "product_id": 81,
+      "defect_type": "Functional",
+      "defect_date": "2024-02-05T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 918.81
+    },
+    "reason": "repair_cost is above maximum: 918.81"
+  },
+  {
+    "row": {
+      "defect_id": 786,
+      "product_id": 54,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-06-24T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 947.21
+    },
+    "reason": "repair_cost is above maximum: 947.21"
+  },
+  {
+    "row": {
+      "defect_id": 792,
+      "product_id": 99,
+      "defect_type": "Functional",
+      "defect_date": "2024-03-05T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 948.05
+    },
+    "reason": "repair_cost is above maximum: 948.05"
+  },
+  {
+    "row": {
+      "defect_id": 799,
+      "product_id": 87,
+      "defect_type": "Structural",
+      "defect_date": "2024-06-08T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 914.5
+    },
+    "reason": "repair_cost is above maximum: 914.5"
+  },
+  {
+    "row": {
+      "defect_id": 803,
+      "product_id": 93,
+      "defect_type": "Structural",
+      "defect_date": "2024-01-08T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 911.03
+    },
+    "reason": "repair_cost is above maximum: 911.03"
+  },
+  {
+    "row": {
+      "defect_id": 806,
+      "product_id": 22,
+      "defect_type": "Functional",
+      "defect_date": "2024-04-08T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 996.6
+    },
+    "reason": "repair_cost is above maximum: 996.6"
+  },
+  {
+    "row": {
+      "defect_id": 809,
+      "product_id": 8,
+      "defect_type": "Structural",
+      "defect_date": "2024-03-19T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 956.44
+    },
+    "reason": "repair_cost is above maximum: 956.44"
+  },
+  {
+    "row": {
+      "defect_id": 810,
+      "product_id": 77,
+      "defect_type": "Functional",
+      "defect_date": "2024-06-30T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 916.1
+    },
+    "reason": "repair_cost is above maximum: 916.1"
+  },
+  {
+    "row": {
+      "defect_id": 820,
+      "product_id": 61,
+      "defect_type": "Functional",
+      "defect_date": "2024-02-19T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 937.41
+    },
+    "reason": "repair_cost is above maximum: 937.41"
+  },
+  {
+    "row": {
+      "defect_id": 821,
+      "product_id": 65,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-02-11T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Moderate",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 960.72
+    },
+    "reason": "repair_cost is above maximum: 960.72"
+  },
+  {
+    "row": {
+      "defect_id": 822,
+      "product_id": 41,
+      "defect_type": "Functional",
+      "defect_date": "2024-02-25T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 988.9
+    },
+    "reason": "repair_cost is above maximum: 988.9"
+  },
+  {
+    "row": {
+      "defect_id": 827,
+      "product_id": 96,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-01-19T00:00:00",
+      "defect_location": "Component",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 904.55
+    },
+    "reason": "repair_cost is above maximum: 904.55"
+  },
+  {
+    "row": {
+      "defect_id": 846,
+      "product_id": 48,
+      "defect_type": "Structural",
+      "defect_date": "2024-06-25T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 937.74
+    },
+    "reason": "repair_cost is above maximum: 937.74"
+  },
+  {
+    "row": {
+      "defect_id": 857,
+      "product_id": 49,
+      "defect_type": "Functional",
+      "defect_date": "2024-04-10T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 992.76
+    },
+    "reason": "repair_cost is above maximum: 992.76"
+  },
+  {
+    "row": {
+      "defect_id": 861,
+      "product_id": 51,
+      "defect_type": "Structural",
+      "defect_date": "2024-01-11T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Critical",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 915.73
+    },
+    "reason": "repair_cost is above maximum: 915.73"
+  },
+  {
+    "row": {
+      "defect_id": 864,
+      "product_id": 95,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-01-03T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 951.99
+    },
+    "reason": "repair_cost is above maximum: 951.99"
+  },
+  {
+    "row": {
+      "defect_id": 871,
+      "product_id": 59,
+      "defect_type": "Structural",
+      "defect_date": "2024-06-13T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 992.01
+    },
+    "reason": "repair_cost is above maximum: 992.01"
+  },
+  {
+    "row": {
+      "defect_id": 879,
+      "product_id": 37,
+      "defect_type": "Structural",
+      "defect_date": "2024-03-11T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 939.94
+    },
+    "reason": "repair_cost is above maximum: 939.94"
+  },
+  {
+    "row": {
+      "defect_id": 890,
+      "product_id": 49,
+      "defect_type": "Structural",
+      "defect_date": "2024-06-05T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 901.01
+    },
+    "reason": "repair_cost is above maximum: 901.01"
+  },
+  {
+    "row": {
+      "defect_id": 894,
+      "product_id": 73,
+      "defect_type": "Structural",
+      "defect_date": "2024-05-19T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 902.78
+    },
+    "reason": "repair_cost is above maximum: 902.78"
+  },
+  {
+    "row": {
+      "defect_id": 897,
+      "product_id": 56,
+      "defect_type": "Functional",
+      "defect_date": "2024-05-15T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 991.95
+    },
+    "reason": "repair_cost is above maximum: 991.95"
+  },
+  {
+    "row": {
+      "defect_id": 907,
+      "product_id": 4,
+      "defect_type": "Structural",
+      "defect_date": "2024-02-16T00:00:00",
+      "defect_location": "Component",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 988.05
+    },
+    "reason": "repair_cost is above maximum: 988.05"
+  },
+  {
+    "row": {
+      "defect_id": 926,
+      "product_id": 16,
+      "defect_type": "Functional",
+      "defect_date": "2024-01-12T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 933.37
+    },
+    "reason": "repair_cost is above maximum: 933.37"
+  },
+  {
+    "row": {
+      "defect_id": 928,
+      "product_id": 80,
+      "defect_type": "Structural",
+      "defect_date": "2024-04-27T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Moderate",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 904.57
+    },
+    "reason": "repair_cost is above maximum: 904.57"
+  },
+  {
+    "row": {
+      "defect_id": 945,
+      "product_id": 10,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-05-24T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 989.49
+    },
+    "reason": "repair_cost is above maximum: 989.49"
+  },
+  {
+    "row": {
+      "defect_id": 948,
+      "product_id": 70,
+      "defect_type": "Structural",
+      "defect_date": "2024-02-16T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 947.83
+    },
+    "reason": "repair_cost is above maximum: 947.83"
+  },
+  {
+    "row": {
+      "defect_id": 956,
+      "product_id": 43,
+      "defect_type": "Functional",
+      "defect_date": "2024-03-01T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 962.48
+    },
+    "reason": "repair_cost is above maximum: 962.48"
+  },
+  {
+    "row": {
+      "defect_id": 959,
+      "product_id": 53,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-04-27T00:00:00",
+      "defect_location": "Component",
+      "severity": "Critical",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 916.49
+    },
+    "reason": "repair_cost is above maximum: 916.49"
+  },
+  {
+    "row": {
+      "defect_id": 969,
+      "product_id": 6,
+      "defect_type": "Structural",
+      "defect_date": "2024-03-15T00:00:00",
+      "defect_location": "Surface",
+      "severity": "Minor",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 945.17
+    },
+    "reason": "repair_cost is above maximum: 945.17"
+  },
+  {
+    "row": {
+      "defect_id": 984,
+      "product_id": 43,
+      "defect_type": "Functional",
+      "defect_date": "2024-06-22T00:00:00",
+      "defect_location": "Internal",
+      "severity": "Critical",
+      "inspection_method": "Manual Testing",
+      "repair_cost": 941.33
+    },
+    "reason": "repair_cost is above maximum: 941.33"
+  },
+  {
+    "row": {
+      "defect_id": 994,
+      "product_id": 77,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-02-11T00:00:00",
+      "defect_location": "Component",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 970.37
+    },
+    "reason": "repair_cost is above maximum: 970.37"
+  },
+  {
+    "row": {
+      "defect_id": 997,
+      "product_id": 23,
+      "defect_type": "Functional",
+      "defect_date": "2024-03-21T00:00:00",
+      "defect_location": "Component",
+      "severity": "Moderate",
+      "inspection_method": "Automated Testing",
+      "repair_cost": 944.07
+    },
+    "reason": "repair_cost is above maximum: 944.07"
+  },
+  {
+    "row": {
+      "defect_id": 1000,
+      "product_id": 1,
+      "defect_type": "Cosmetic",
+      "defect_date": "2024-03-23T00:00:00",
+      "defect_location": "Component",
+      "severity": "Minor",
+      "inspection_method": "Visual inspection",
+      "repair_cost": 963.4
+    },
+    "reason": "repair_cost is above maximum: 963.4"
+  },
+  {
+    "row": {
       "defect_id": 1001,
       "product_id": 55,
       "defect_type": "Functional",

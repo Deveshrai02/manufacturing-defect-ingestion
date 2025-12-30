@@ -33,3 +33,7 @@ validations:
       - Visual inspection
       - Automated Testing
       - Manual Testing
+
+  repair_cost:
+    min: 0.0 
+    max: 900.0
